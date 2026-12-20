@@ -5,7 +5,7 @@
 #   nix run .#update-version              # latest GitHub release
 #   nix run .#update-version -- 3.0.2     # specific version (no v prefix)
 #
-# Always re-downloads the checksum file and rewrites pin.nix if anything changed.
+# Always re-downloads the checksum file and rewrites pin.nix.
 
 set -euo pipefail
 
